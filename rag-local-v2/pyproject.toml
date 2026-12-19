@@ -1,0 +1,10 @@
+[tool.ruff]
+line-length = 100
+# Vendored from the rag-eval-kit; kept byte-for-byte so upgrades stay a plain copy.
+extend-exclude = ["evals/retrieval_metrics.py", "evals/compare_runs.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["config", "evals", "rag"]
